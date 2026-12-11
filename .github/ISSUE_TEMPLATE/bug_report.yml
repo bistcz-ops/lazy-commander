@@ -1,0 +1,45 @@
+name: Bug report / Nahlásit chybu
+description: Something doesn't work as expected. / Něco nefunguje, jak má.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! English or Czech is fine. / Díky za nahlášení! Pište anglicky nebo česky.
+        **Please remove personal information (file names, user names, paths) from screenshots.**
+        **Ze screenshotů prosím odstraňte osobní údaje (názvy souborů, uživatelská jména, cesty).**
+  - type: input
+    id: version
+    attributes:
+      label: Lazy Commander version / Verze
+      description: Help → About / Nápověda → O aplikaci
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model / Verze macOS a model Macu
+      placeholder: "macOS 15.4, MacBook Air M2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Postup
+      placeholder: |
+        1. Select a folder in the left pane
+        2. Press F5
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead? / Co jste čekali a co se stalo?
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, files involved (cloud folder, external disk, network share…) / Screenshoty, typ umístění

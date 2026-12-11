@@ -1,0 +1,16 @@
+name: Feature request / Návrh funkce
+description: Suggest an idea or improvement. / Navrhněte nápad nebo vylepšení.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do? / Co byste chtěli dělat?
+      description: Describe the task, not only the solution. / Popište úkol, nejen řešení.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Lazy Commander help? / Jak by mohl Lazy Commander pomoct?
+      description: If you know how another file manager does it, mention it. / Pokud víte, jak to řeší jiný správce souborů, napište to.

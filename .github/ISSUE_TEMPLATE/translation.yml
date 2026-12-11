@@ -1,0 +1,30 @@
+name: Translation / Překlad
+description: Add or improve a language pack. / Přidejte nebo vylepšete jazykový balíček.
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In the app: **Configuration → Language → Export Template**. Translate the `.lng` file, fill in `meta.code`, `meta.name`, `meta.native_name` and `meta.author` (the name you want to be credited with), then attach the file below.
+        V aplikaci: **Konfigurace → Jazyk → Exportovat šablonu**. Přeložte soubor `.lng`, vyplňte `meta.code`, `meta.name`, `meta.native_name` a `meta.author` (jméno, pod kterým chcete být uvedeni) a soubor přiložte níže.
+  - type: input
+    id: language
+    attributes:
+      label: Language / Jazyk
+      placeholder: "Magyar (hu)"
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Attach the .lng file / Přiložte soubor .lng
+      description: Drag and drop the file here. / Přetáhněte soubor sem.
+    validations:
+      required: true
+  - type: checkboxes
+    id: license
+    attributes:
+      label: Permission / Souhlas
+      options:
+        - label: I allow my translation to be distributed with Lazy Commander, including future paid versions. / Souhlasím, že můj překlad bude šířen s Lazy Commanderem, včetně budoucích placených verzí.
+          required: true
