@@ -93,7 +93,7 @@
 
 ## Languages
 
-English, Čeština, Slovenčina, Deutsch, Polski, Español and Français. German, Polish and Slovak are partly translated, and missing texts fall back to English.
+English, Čeština, Slovenčina, Deutsch, Polski, Español and Français. All seven are fully translated.
 
 Want Lazy Commander in your language? In the app, open **Configuration → Language → Export Template**, translate the `.lng` file and send it in a [translation issue](https://github.com/bistcz-ops/lazy-commander/issues/new/choose). Translators are credited in the app.
 
@@ -101,9 +101,11 @@ Want Lazy Commander in your language? In the app, open **Configuration → Langu
 
 Lazy Commander contains no telemetry, no analytics and no network code. Files leave your Mac only when you explicitly send them with AirDrop, Mail, Messages or Tailscale. Settings are stored locally in `~/Library/Application Support/LazyCommander/`. Details are in [PRIVACY.md](PRIVACY.md).
 
-## Bugs and ideas
+## Bugs, ideas and contact
 
 Please use [Issues](https://github.com/bistcz-ops/lazy-commander/issues). When attaching screenshots, check that they don't show any personal information (file names, user names, paths).
+
+For anything else (licensing, business, press), write to **hello@lazycommander.app**.
 
 ## Is it free?
 

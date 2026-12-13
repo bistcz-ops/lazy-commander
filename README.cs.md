@@ -93,7 +93,7 @@
 
 ## Jazyky
 
-English, Čeština, Slovenčina, Deutsch, Polski, Español a Français. Němčina, polština a slovenština jsou přeložené částečně a chybějící texty se zobrazí anglicky.
+English, Čeština, Slovenčina, Deutsch, Polski, Español a Français. Všech sedm jazyků je přeložených celých.
 
 Chcete Lazy Commander ve svém jazyce? V aplikaci otevřete **Konfigurace → Jazyk → Exportovat šablonu**, přeložte soubor `.lng` a pošlete ho v [issue s překladem](https://github.com/bistcz-ops/lazy-commander/issues/new/choose). Překladatelé jsou uvedeni v aplikaci.
 
@@ -101,9 +101,11 @@ Chcete Lazy Commander ve svém jazyce? V aplikaci otevřete **Konfigurace → Ja
 
 Lazy Commander neobsahuje telemetrii, analytiku ani síťový kód. Soubory opustí váš Mac jen tehdy, když je sami pošlete přes AirDrop, Mail, Zprávy nebo Tailscale. Nastavení se ukládá jen lokálně do `~/Library/Application Support/LazyCommander/`. Podrobnosti najdete v [PRIVACY.md](PRIVACY.md).
 
-## Chyby a nápady
+## Chyby, nápady a kontakt
 
 Pište prosím do [Issues](https://github.com/bistcz-ops/lazy-commander/issues). Česky i anglicky. Když přikládáte screenshot, zkontrolujte, že na něm nejsou osobní údaje (názvy souborů, uživatelská jména, cesty).
+
+Ostatní dotazy (licence, spolupráce, média) posílejte na **hello@lazycommander.app**.
 
 ## Je to zdarma?
 

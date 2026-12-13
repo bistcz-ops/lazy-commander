@@ -9,6 +9,8 @@
 
 If a future version adds any feature that uses the network (for example an optional update check), it will be off by default and described here first.
 
+Questions about privacy: **hello@lazycommander.app**
+
 ---
 
 # Soukromí (česky)
@@ -21,3 +23,5 @@ If a future version adds any feature that uses the network (for example an optio
 - **Oprávnění.** macOS se může ptát na přístup k Ploše, Dokumentům, Stahování, vyměnitelným nebo síťovým diskům, případně na Plný přístup k disku. Lazy Commander tato oprávnění používá jen k zobrazení a správě vašich souborů.
 
 Pokud budoucí verze přidá funkci, která používá síť (například volitelnou kontrolu aktualizací), bude ve výchozím stavu vypnutá a nejdřív ji popíšeme zde.
+
+Dotazy k soukromí: **hello@lazycommander.app**
