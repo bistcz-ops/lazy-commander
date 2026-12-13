@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/price-free-orange" alt="Free">
 </p>
 
-<!-- SCREENSHOT: add assets/screenshot-main.png taken from a demo user account (no personal data) -->
+![Lazy Commander: Downloads in the left panel, Documents in the right panel](assets/screenshots/main-en-light.png)
 
 ---
 
@@ -82,11 +82,21 @@
 | `Ctrl+M` | Multi-Rename Tool | `Option+F5` / `Option+F9` | Pack / unpack ZIP |
 | `Option+←` / `Option+→` | History back / forward | `F1` | All shortcuts |
 
+## Screenshots
+
+**Dark theme.** Six built-in themes, from classic light to retro blue.
+
+![Lazy Commander in the dark theme](assets/screenshots/main-en-dark.png)
+
+**Keyboard shortcuts.** Every action can be remapped in Configuration.
+
+![Keyboard shortcuts in Configuration](assets/screenshots/settings-hotkeys-en.png)
+
 ## Download and install
 
 1. Download the latest `.dmg` from **[Releases](https://github.com/bistcz-ops/lazy-commander/releases)**.
-2. Open it and drag **Lazy Commander** to **Applications**.
-3. **First launch:** this beta is not yet notarized by Apple, so macOS will block it the first time. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Lazy Commander. You only need to do this once.
+2. Open it and drag **Lazy Commander** to **Applications**. Always start it from the Applications folder, not directly from the disk image.
+3. **First launch:** this beta is not yet notarized by Apple, so macOS will say it cannot verify Lazy Commander. Click **Done**, not *Move to Trash*. Then open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Lazy Commander and start the app again. You only need to do this once.
 4. **Recommended:** give Lazy Commander **Full Disk Access** (System Settings → Privacy & Security → Full Disk Access) so it can browse all your folders without repeated permission prompts. The app has a shortcut to this setting in its Configuration.
 
 **Requirements:** macOS 12 Monterey or later, and a Mac with Apple Silicon (M1 or newer). Intel Macs are not supported yet.

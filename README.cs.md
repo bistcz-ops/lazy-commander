@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/cena-zdarma-orange" alt="Zdarma">
 </p>
 
-<!-- SCREENSHOT: doplnit assets/screenshot-main-cs.png z ukázkového uživatelského účtu (bez osobních dat) -->
+![Lazy Commander: vlevo Stažené soubory, vpravo Dokumenty](assets/screenshots/main-cs-light.png)
 
 ---
 
@@ -82,11 +82,21 @@
 | `Ctrl+M` | Hromadné přejmenování | `Option+F5` / `Option+F9` | Zabalit / rozbalit ZIP |
 | `Option+←` / `Option+→` | Historie zpět / vpřed | `F1` | Všechny zkratky |
 
+## Snímky obrazovky
+
+**Tmavý motiv.** Šest vestavěných motivů, od klasického světlého po retro modrý.
+
+![Lazy Commander v tmavém motivu](assets/screenshots/main-cs-dark.png)
+
+**Klávesové zkratky.** Každou akci si můžete v konfiguraci přemapovat.
+
+![Klávesové zkratky v konfiguraci](assets/screenshots/settings-hotkeys-cs.png)
+
 ## Stažení a instalace
 
 1. Stáhněte poslední `.dmg` ze stránky **[Releases](https://github.com/bistcz-ops/lazy-commander/releases)**.
-2. Otevřete ho a přetáhněte **Lazy Commander** do složky **Aplikace**.
-3. **První spuštění:** tahle beta zatím není notarizovaná u Applu, takže ji macOS napoprvé zablokuje. Otevřete **Nastavení systému → Soukromí a zabezpečení**, sjeďte dolů a u Lazy Commanderu klikněte na **Přesto otevřít**. Stačí to udělat jednou.
+2. Otevřete ho a přetáhněte **Lazy Commander** do složky **Aplikace**. Spouštějte ho vždy ze složky Aplikace, ne přímo z DMG.
+3. **První spuštění:** tahle beta zatím není notarizovaná u Applu, takže macOS napíše, že ji nemůže ověřit. Klikněte na **Hotovo**, ne na *Přesunout do koše*. Pak otevřete **Nastavení systému → Soukromí a zabezpečení**, sjeďte dolů, u Lazy Commanderu klikněte na **Přesto otevřít** a aplikaci spusťte znovu. Stačí to udělat jednou.
 4. **Doporučeno:** povolte Lazy Commanderu **Plný přístup k disku** (Nastavení systému → Soukromí a zabezpečení → Plný přístup k disku). Pak může procházet všechny složky bez opakovaných dotazů. V konfiguraci aplikace na to najdete zkratku.
 
 **Požadavky:** macOS 12 Monterey nebo novější a Mac s čipem Apple Silicon (M1 a novější). Macy s Intelem zatím podporované nejsou.
