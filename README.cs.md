@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bistcz-ops/lazy-commander/releases/latest"><img src="https://img.shields.io/github/v/release/bistcz-ops/lazy-commander?include_prereleases&label=st%C3%A1hnout" alt="Poslední verze"></a>
+  <a href="https://github.com/bistcz-ops/lazy-commander/releases"><img src="https://img.shields.io/github/v/release/bistcz-ops/lazy-commander?include_prereleases&label=st%C3%A1hnout" alt="Poslední verze"></a>
   <img src="https://img.shields.io/badge/macOS-12%2B-blue" alt="macOS 12 a novější">
   <img src="https://img.shields.io/badge/Apple%20Silicon-nativn%C4%9B-brightgreen" alt="Nativně pro Apple Silicon">
   <img src="https://img.shields.io/badge/cena-zdarma-orange" alt="Zdarma">
