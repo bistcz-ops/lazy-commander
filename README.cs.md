@@ -10,6 +10,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/bistcz-ops/lazy-commander/releases/download/v1.0.0-beta.1/LazyCommander-1.0.0-beta.1-arm64.dmg"><img src="assets/download-cs.svg" width="360" alt="Stáhnout Lazy Commander pro macOS (DMG)"></a><br>
+  <sub>1.0 Public Beta 1 · 6 MB · <a href="#stažení-a-instalace">Jak aplikaci poprvé spustit</a></sub>
+</p>
+
+<p align="center">
   <a href="README.md">English</a> · <b>Čeština</b>
 </p>
 

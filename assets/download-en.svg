@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="72" viewBox="0 0 360 72" role="img" aria-label="Download for macOS">
+  <title>Download for macOS</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2fb455"/>
+      <stop offset="1" stop-color="#1f883d"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="358" height="70" rx="14" fill="url(#bg)" stroke="#1a7f37" stroke-width="2"/>
+  <path d="M15 3h330" stroke="#fff" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>
+  <g fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(24 18)">
+    <path d="M18 2v21"/>
+    <path d="M9 14l9 9 9-9"/>
+    <path d="M3 26v5a4 4 0 0 0 4 4h22a4 4 0 0 0 4-4v-5"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#fff">
+    <text x="78" y="35" font-size="23" font-weight="700">Download for macOS</text>
+    <text x="78" y="55" font-size="13.5" fill-opacity=".9">Free · Apple Silicon · macOS 12+</text>
+  </g>
+</svg>
