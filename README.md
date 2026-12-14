@@ -99,10 +99,18 @@
 
 ## Download and install
 
-1. Download the latest `.dmg` from **[Releases](https://github.com/bistcz-ops/lazy-commander/releases)**.
+1. Download the `.dmg` with the green button above, or the latest one from **[Releases](https://github.com/bistcz-ops/lazy-commander/releases)**.
 2. Open it and drag **Lazy Commander** to **Applications**. Always start it from the Applications folder, not directly from the disk image.
-3. **First launch:** this beta is not yet notarized by Apple, so macOS will say it cannot verify Lazy Commander. Click **Done**, not *Move to Trash*. Then open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Lazy Commander and start the app again. You only need to do this once.
-4. **Recommended:** give Lazy Commander **Full Disk Access** (System Settings → Privacy & Security → Full Disk Access) so it can browse all your folders without repeated permission prompts. The app has a shortcut to this setting in its Configuration.
+
+> [!IMPORTANT]
+> **First launch: macOS blocks the app the first time.** This beta is not yet notarized by Apple, so macOS says it cannot verify Lazy Commander. Unblock it once and it opens normally from then on:
+>
+> 1. In the dialog, click **Done**, not *Move to Trash*.
+> 2. Open **System Settings → Privacy & Security** and scroll down.
+> 3. Next to Lazy Commander, click **Open Anyway** and confirm with your password or Touch ID.
+> 4. Start Lazy Commander again from the Applications folder.
+
+3. **Recommended:** give Lazy Commander **Full Disk Access** (System Settings → Privacy & Security → Full Disk Access) so it can browse all your folders without repeated permission prompts. The app has a shortcut to this setting in its Configuration.
 
 **Requirements:** macOS 12 Monterey or later, and a Mac with Apple Silicon (M1 or newer). Intel Macs are not supported yet.
 

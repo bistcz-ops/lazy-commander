@@ -99,10 +99,18 @@
 
 ## Stažení a instalace
 
-1. Stáhněte poslední `.dmg` ze stránky **[Releases](https://github.com/bistcz-ops/lazy-commander/releases)**.
+1. Stáhněte `.dmg` zeleným tlačítkem nahoře, nebo poslední verzi ze stránky **[Releases](https://github.com/bistcz-ops/lazy-commander/releases)**.
 2. Otevřete ho a přetáhněte **Lazy Commander** do složky **Aplikace**. Spouštějte ho vždy ze složky Aplikace, ne přímo z DMG.
-3. **První spuštění:** tahle beta zatím není notarizovaná u Applu, takže macOS napíše, že ji nemůže ověřit. Klikněte na **Hotovo**, ne na *Přesunout do koše*. Pak otevřete **Nastavení systému → Soukromí a zabezpečení**, sjeďte dolů, u Lazy Commanderu klikněte na **Přesto otevřít** a aplikaci spusťte znovu. Stačí to udělat jednou.
-4. **Doporučeno:** povolte Lazy Commanderu **Plný přístup k disku** (Nastavení systému → Soukromí a zabezpečení → Plný přístup k disku). Pak může procházet všechny složky bez opakovaných dotazů. V konfiguraci aplikace na to najdete zkratku.
+
+> [!IMPORTANT]
+> **První spuštění: macOS aplikaci napoprvé zablokuje.** Tahle beta zatím není notarizovaná u Applu, takže macOS napíše, že Lazy Commander nemůže ověřit. Stačí ho jednou odblokovat a pak už se spouští normálně:
+>
+> 1. V dialogu klikněte na **Hotovo**, ne na *Přesunout do koše*.
+> 2. Otevřete **Nastavení systému → Soukromí a zabezpečení** a sjeďte dolů.
+> 3. U Lazy Commanderu klikněte na **Přesto otevřít** a potvrďte heslem nebo Touch ID.
+> 4. Spusťte Lazy Commander znovu ze složky Aplikace.
+
+3. **Doporučeno:** povolte Lazy Commanderu **Plný přístup k disku** (Nastavení systému → Soukromí a zabezpečení → Plný přístup k disku). Pak může procházet všechny složky bez opakovaných dotazů. V konfiguraci aplikace na to najdete zkratku.
 
 **Požadavky:** macOS 12 Monterey nebo novější a Mac s čipem Apple Silicon (M1 a novější). Macy s Intelem zatím podporované nejsou.
 
