@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bistcz-ops/lazy-commander/releases/download/v1.0.0-beta.1/LazyCommander-1.0.0-beta.1-arm64.dmg"><img src="assets/download-en.svg" width="360" alt="Download Lazy Commander for macOS (DMG)"></a><br>
-  <sub>1.0 Public Beta 1 · 6 MB · <a href="#download-and-install">How to open it the first time</a></sub>
+  <a href="https://github.com/bistcz-ops/lazy-commander/releases/download/v1.0.1-beta/LazyCommander-1.0.1-beta-arm64.dmg"><img src="assets/download-en.svg" width="360" alt="Download Lazy Commander for macOS (DMG)"></a><br>
+  <sub>1.0.1 Public Beta · 6 MB · <a href="#download-and-install">How to open it the first time</a></sub>
 </p>
 
 <p align="center">
